@@ -1,0 +1,21 @@
+{
+  "name": "payload-multi-tenant-relationship-race-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal reproducer for plugin-multi-tenant + array-of-relationship race condition during validation.",
+  "scripts": {
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down -v",
+    "repro": "docker compose up -d --wait && tsx src/repro.ts"
+  },
+  "dependencies": {
+    "@payloadcms/db-mongodb": "3.84.1",
+    "@payloadcms/plugin-multi-tenant": "3.84.1",
+    "payload": "3.84.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
