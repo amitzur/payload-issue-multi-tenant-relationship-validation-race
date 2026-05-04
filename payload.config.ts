@@ -70,6 +70,8 @@ export const buildReproConfig = (mongoUrl: string) =>
                 type: 'relationship',
                 relationTo: 'items',
                 required: true,
+                // Uncomment this to make the repro script pass
+                // validate: async (): Promise<true> => true,
               },
             ],
           },
